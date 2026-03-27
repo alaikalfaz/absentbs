@@ -1,0 +1,23 @@
+{
+  "name": "E-ABSEN MI NU TBS KUDUS",
+  "short_name": "E-Absen TBS",
+  "description": "Sistem Absensi Online MI NU Tasywiquth Thullab Salafiyyah Kudus",
+  "start_url": "/",
+  "display": "standalone",
+  "orientation": "portrait",
+  "background_color": "#f0fdf4",
+  "theme_color": "#166534",
+  "categories": ["education", "productivity"],
+  "lang": "id",
+  "icons": [
+    {
+      "src": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEjPYryxoUxqyRIrWLkqi-iiss1qJ4lLV2GCxVU9CztIr72jMEuQY_uhZqW7f6W3B6qPyeIx0Xudo2N-2ONum9QXx6PkB3Mqcawgll42jWpXjSk7GKqSVmCgYvD3h2CdqrhaHyV0y6he047FE2FwhBObL2HbUNhv-ZgiwEdTWAfrFcpfrw/s220/LOGO%20TBS.png",
+      "sizes": "220x220",
+      "type": "image/png",
+      "purpose": "any maskable"
+    }
+  ],
+  "screenshots": [],
+  "related_applications": [],
+  "prefer_related_applications": false
+}
